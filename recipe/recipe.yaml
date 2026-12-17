@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.2.16.20261122"
+  version: "0.2.16.20261216"
 
 package:
   name: types-pyaudio
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/types-pyaudio/types_pyaudio-${{ version }}.tar.gz
-  sha256: 220d1b95fd662f3e1de236ccd5e391c8a7505e9894b4b2c97aa5c8ff35f7200d
+  sha256: ee05299893c7761c563afc6d07fb4c180b272a990c8a51a277a7de1ec777ea17
 
 build:
   number: 0
